@@ -1,0 +1,23 @@
+# Python virtual environment and cache
+.venv/
+__pycache__/
+*.pyc
+
+# Dataset: 208 MB, above GitHub's limit of 100 MB per file.
+# Put YelpChi.mat in this folder by hand to run the project.
+YelpChi.mat
+
+# Results downloaded from the platform
+resultats*.csv
+
+# Secrets and personal settings
+.env
+.streamlit/secrets.toml
+.claude/settings.local.json
+.vscode/
+
+# Temporary files (Windows, macOS, Word)
+Thumbs.db
+desktop.ini
+.DS_Store
+~$*

@@ -1,0 +1,74 @@
+train      : 33072 avis, 14.53% fake
+validation :  3675 avis, 14.53% fake
+test       :  9187 avis, 14.53% fake
+Appareil : cpu
+epoch  10  loss=0.857  AP val=0.547
+epoch  20  loss=0.728  AP val=0.602
+epoch  30  loss=0.652  AP val=0.643
+epoch  40  loss=0.610  AP val=0.675
+epoch  50  loss=0.566  AP val=0.688
+epoch  60  loss=0.530  AP val=0.698
+epoch  70  loss=0.499  AP val=0.703
+epoch  80  loss=0.477  AP val=0.711
+epoch  90  loss=0.449  AP val=0.718
+epoch 100  loss=0.435  AP val=0.720
+epoch 110  loss=0.412  AP val=0.727
+epoch 120  loss=0.400  AP val=0.729
+epoch 130  loss=0.390  AP val=0.734
+epoch 140  loss=0.384  AP val=0.740
+epoch 150  loss=0.369  AP val=0.743
+epoch 160  loss=0.357  AP val=0.746
+epoch 170  loss=0.344  AP val=0.748
+epoch 180  loss=0.340  AP val=0.750
+epoch 190  loss=0.333  AP val=0.751
+epoch 200  loss=0.318  AP val=0.755
+epoch 210  loss=0.313  AP val=0.755
+epoch 220  loss=0.316  AP val=0.758
+epoch 230  loss=0.321  AP val=0.763
+epoch 240  loss=0.305  AP val=0.764
+epoch 250  loss=0.303  AP val=0.762
+epoch 260  loss=0.295  AP val=0.762
+epoch 270  loss=0.293  AP val=0.769
+epoch 280  loss=0.284  AP val=0.766
+epoch 290  loss=0.286  AP val=0.773
+epoch 300  loss=0.271  AP val=0.768
+epoch 310  loss=0.274  AP val=0.768
+epoch 320  loss=0.277  AP val=0.766
+epoch 330  loss=0.258  AP val=0.772
+epoch 340  loss=0.263  AP val=0.772
+epoch 350  loss=0.256  AP val=0.775
+epoch 360  loss=0.259  AP val=0.767
+epoch 370  loss=0.256  AP val=0.774
+epoch 380  loss=0.249  AP val=0.767
+epoch 390  loss=0.248  AP val=0.769
+epoch 400  loss=0.248  AP val=0.770
+epoch 410  loss=0.245  AP val=0.768
+epoch 420  loss=0.242  AP val=0.773
+epoch 430  loss=0.244  AP val=0.772
+epoch 440  loss=0.242  AP val=0.772
+epoch 450  loss=0.238  AP val=0.776
+epoch 460  loss=0.236  AP val=0.776
+epoch 470  loss=0.235  AP val=0.781
+epoch 480  loss=0.244  AP val=0.780
+epoch 490  loss=0.237  AP val=0.783
+epoch 500  loss=0.232  AP val=0.775
+epoch 510  loss=0.237  AP val=0.778
+epoch 520  loss=0.228  AP val=0.783
+epoch 530  loss=0.230  AP val=0.778
+epoch 540  loss=0.217  AP val=0.780
+epoch 550  loss=0.226  AP val=0.785
+epoch 560  loss=0.221  AP val=0.781
+epoch 570  loss=0.221  AP val=0.783
+epoch 580  loss=0.223  AP val=0.776
+epoch 590  loss=0.219  AP val=0.778
+epoch 600  loss=0.221  AP val=0.785
+
+Meilleure epoque : 600 (AP val=0.785), seuil=0.706
+
+GraphSAGE (test)
+  AUC=0.941  AP=0.817  F1(fake)=0.752  F1-macro=0.855
+  Confusion [[reel ok, reel->fake], [fake rate, fake ok]] : [[7537, 315], [341, 994]]
+
+Gradient boosting sans graphe (test)
+  AUC=0.948  AP=0.828  F1(fake)=0.740  F1-macro=0.847
+  Confusion [[reel ok, reel->fake], [fake rate, fake ok]] : [[7459, 393], [321, 1014]]

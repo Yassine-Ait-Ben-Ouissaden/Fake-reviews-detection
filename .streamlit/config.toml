@@ -1,0 +1,13 @@
+[server]
+# The platform is only reachable from this computer
+address = "localhost"
+maxUploadSize = 50
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "dark"
+backgroundColor = "#0b0b0b"
+secondaryBackgroundColor = "#191919"
+primaryColor = "#338ced"
